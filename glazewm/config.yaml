@@ -1,0 +1,122 @@
+gaps:
+  # Gap between adjacent tiling windows.
+  inner_gap: "5px"
+  # Gap between windows and screen edge.
+  outer_gap:
+    top: "15px"
+    right: "5px"
+    bottom: "15px"
+    left: "5px"
+
+workspaces:
+  - name: "1"
+  - name: "2"
+  - name: "3"
+  - name: "4"
+  - name: "5"
+  - name: "6"
+  - name: "7"
+  - name: "8"
+  - name: "9"
+  - name: "10"
+
+keybindings:
+  # ======================
+  # Focus windows
+  # ======================
+  - commands: ["focus --direction left"]
+    bindings: ["Alt+Left"]
+  - commands: ["focus --direction right"]
+    bindings: ["Alt+Right"]
+  - commands: ["focus --direction up"]
+    bindings: ["Alt+Up"]
+  - commands: ["focus --direction down"]
+    bindings: ["Alt+Down"]
+
+  # ======================
+  # Move window
+  # ======================
+  - commands: ["move --direction left"]
+    bindings: ["Alt+Shift+Left"]
+  - commands: ["move --direction right"]
+    bindings: ["Alt+Shift+Right"]
+  - commands: ["move --direction up"]
+    bindings: ["Alt+Shift+Up"]
+  - commands: ["move --direction down"]
+    bindings: ["Alt+Shift+Down"]
+
+  # ======================
+  # Resize windows (Ctrl+Alt+Arrow)
+  # ======================
+  - commands: ["resize --width -5%"]
+    bindings: ["Ctrl+Alt+Left"]
+  - commands: ["resize --width +5%"]
+    bindings: ["Ctrl+Alt+Right"]
+  - commands: ["resize --height -5%"]
+    bindings: ["Ctrl+Alt+Up"]
+  - commands: ["resize --height +5%"]
+    bindings: ["Ctrl+Alt+Down"]
+
+  # ======================
+  # Workspace switching
+  # ======================
+  - commands: ["focus --workspace 1"]
+    bindings: ["Alt+1"]
+    repeat: false
+  - commands: ["focus --workspace 2"]
+    bindings: ["Alt+2"]
+    repeat: false
+  - commands: ["focus --workspace 3"]
+    bindings: ["Alt+3"]
+    repeat: false
+  - commands: ["focus --workspace 4"]
+    bindings: ["Alt+4"]
+    repeat: false
+  - commands: ["focus --workspace 5"]
+    bindings: ["Alt+5"]
+    repeat: false
+  - commands: ["focus --workspace 6"]
+    bindings: ["Alt+6"]
+    repeat: false
+  - commands: ["focus --workspace 7"]
+    bindings: ["Alt+7"]
+    repeat: false
+  - commands: ["focus --workspace 8"]
+    bindings: ["Alt+8"]
+    repeat: false
+  - commands: ["focus --workspace 9"]
+    bindings: ["Alt+9"]
+    repeat: false
+  - commands: ["focus --workspace 10"]
+    bindings: ["Alt+0"]
+    repeat: false
+
+  # ======================
+  # Move window to workspace
+  # ======================
+  - commands: ["move --workspace 1"]
+    bindings: ["Alt+Shift+1"]
+  - commands: ["move --workspace 2"]
+    bindings: ["Alt+Shift+2"]
+  - commands: ["move --workspace 3"]
+    bindings: ["Alt+Shift+3"]
+  - commands: ["move --workspace 4"]
+    bindings: ["Alt+Shift+4"]
+  - commands: ["move --workspace 5"]
+    bindings: ["Alt+Shift+5"]
+  - commands: ["move --workspace 6"]
+    bindings: ["Alt+Shift+6"]
+  - commands: ["move --workspace 7"]
+    bindings: ["Alt+Shift+7"]
+  - commands: ["move --workspace 8"]
+    bindings: ["Alt+Shift+8"]
+  - commands: ["move --workspace 9"]
+    bindings: ["Alt+Shift+9"]
+  - commands: ["move --workspace 10"]
+    bindings: ["Alt+Shift+0"]
+
+  # ======================
+  # Layout switching
+  # ======================
+  - commands: ["toggle-tiling"]
+    bindings: ["Alt+Space"]
